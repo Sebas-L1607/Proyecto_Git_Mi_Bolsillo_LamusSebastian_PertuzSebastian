@@ -1,3 +1,3 @@
 # MI BOLSILLO
 
-Programa de consola para organizar gastos personales
+Aplicacion para consultar gastos personales y su total
