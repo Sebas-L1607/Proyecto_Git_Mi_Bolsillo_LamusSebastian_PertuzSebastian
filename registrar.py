@@ -1,3 +1,18 @@
+ARCHIVO_GASTOS = "gastos.txt"  
+
+def cargar_gastos():  
+    gastos = [] 
+        with open(ARCHIVO_GASTOS, "r", encoding="utf-8") as archivo: 
+            for linea in archivo:  
+                if not linea.strip():
+                    continue 
+                descripcion, categoria, monto = linea.rstrip("\n").split(";")  
+                if not 0 < valor < float("inf"): 
+                    raise ValueError("Monto inválido en gastos.txt.")  
+                gastos.append({"descripcion": descripcion, "categoria": categoria, "valor": valor}) 
+    except FileNotFoundError:  
+    return gastos 
+
 def registrar_gasto(gastos): 
     descripcion = input("Descripción: ").strip()  
     categoria = input("Categoría: ").strip()  
