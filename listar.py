@@ -14,5 +14,3 @@ def formatear_valor(valor):
     if decimales:  
         return f"${entero},{decimales}"  
     return f"${entero}"  
-
-listar_gastos(())
