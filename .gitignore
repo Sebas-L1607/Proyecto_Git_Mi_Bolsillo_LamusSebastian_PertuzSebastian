@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.env
+.env.*
+*.tmp
+*.swp
+.DS_Store
+gastos.txt
