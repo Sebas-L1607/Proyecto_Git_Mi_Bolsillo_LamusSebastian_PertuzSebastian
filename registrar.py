@@ -15,18 +15,29 @@ def cargar_gastos():
         return gastos 
     return gastos
 
+def pedir_valor():  
+    while True:  
+        entrada = input("Valor (usa punto para los decimales): ").strip()  
+        try:  
+            valor = float(entrada)  
+        except ValueError:  
+            print("Ingresa un valor numérico.")  
+            continue  
+        if 0 < valor < float("inf"): 
+            return valor  
+        print("El valor debe ser un número finito mayor que cero.")
+
 def registrar_gasto(gastos): 
     descripcion = input("Descripción: ").strip()  
     categoria = input("Categoría: ").strip()  
     if not descripcion or not categoria or ";" in descripcion or ";" in categoria:  
         print("Escribe una descripción y una categoría sin punto y coma.")  
         return  
-    valor = float(input("Valor: ")) 
+    valor = pedir_valor()
     gasto = {  
         "descripcion": descripcion,  
         "categoria": categoria, 
         "valor": valor,  
     } 
-    
     gastos.append(gasto)  
     print(f'Gasto "{descripcion}" registrado correctamente.')
