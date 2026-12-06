@@ -12,4 +12,20 @@ def mostrar_menu():  # Presenta las opciones disponibles.
     print("4. Salir") 
     print("==========================================")  
 
-lista_gastos = [] 
+def main():  
+    lista_gastos = [] 
+    while True: 
+        mostrar_menu() 
+        opcion = input("Seleccione una opción: ").strip() 
+        if opcion == "1": 
+            registrar.registrar_gasto(lista_gastos)  
+        elif opcion == "2": 
+            listar.listar_gastos(lista_gastos) 
+        elif opcion == "3": 
+            total.mostrar_total(lista_gastos) 
+        elif opcion == "4":  
+            print("Gracias por usar MiBolsillo.")  
+            break  
+        else:  
+            print("Opción inválida. Elige un número del 1 al 4.") 
+
