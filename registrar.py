@@ -8,6 +8,7 @@ def cargar_gastos():
                 if not linea.strip():
                     continue 
                 descripcion, categoria, monto = linea.rstrip("\n").split(";")  
+                valor = float(monto)
                 if not 0 < valor < float("inf"): 
                     raise ValueError("Monto inválido en gastos.txt.")  
                 gastos.append({"descripcion": descripcion, "categoria": categoria, "valor": valor}) 
@@ -39,5 +40,11 @@ def registrar_gasto(gastos):
         "categoria": categoria, 
         "valor": valor,  
     } 
+    try: 
+        with open(ARCHIVO_GASTOS, "a", encoding="utf-8") as archivo: 
+            archivo.write(f"{descripcion};{categoria};{valor}\n") 
+    except OSError:  
+        print("No se pudo guardar el gasto en gastos.txt.")  
+        return  
     gastos.append(gasto)  
     print(f'Gasto "{descripcion}" registrado correctamente.')
