@@ -29,3 +29,4 @@ def main():
         else:  
             print("Opción inválida. Elige un número del 1 al 4.") 
 
+main ()
