@@ -1,3 +1,7 @@
+import registrar  
+import listar  
+import total 
+
 def mostrar_menu():  # Presenta las opciones disponibles.
     print("\n==========================================") 
     print("   MIBOLSILLO - FONDO DE EMPLEADOS UNIDOS")  
