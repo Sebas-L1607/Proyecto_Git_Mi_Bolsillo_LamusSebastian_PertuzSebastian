@@ -13,7 +13,11 @@ def mostrar_menu():  # Presenta las opciones disponibles.
     print("==========================================")  
 
 def main():  
-    lista_gastos = [] 
+    try:  
+        lista_gastos = registrar.cargar_gastos()  
+    except (OSError, ValueError):  
+        print("No se pudo leer gastos.txt. Revisa el archivo antes de continuar.")
+        return  
     while True: 
         mostrar_menu() 
         opcion = input("Seleccione una opción: ").strip() 
@@ -28,5 +32,4 @@ def main():
             break  
         else:  
             print("Opción inválida. Elige un número del 1 al 4.") 
-
 main ()
