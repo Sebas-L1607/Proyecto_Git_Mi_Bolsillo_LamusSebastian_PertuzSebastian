@@ -113,4 +113,51 @@ Archivo: 25-github-pull-request-listar-total-abierto.jpeg.
 Archivo: 29-git-branch-switch-y-status-documentation.png.
 ![Placeholder](https://drive.google.com/file/d/1uLys282-LjUqPutdWIAOZ4M2lrCmihL9/view?usp=drive_link)
 
+## Conflicto de fusión
 
+El listado ya estaba integrado en main cuando intentamos fusionar feature/registrar-gasto. Git marcó un conflicto en el README. Current Change mostraba la descripción de main sobre la consulta de gastos y el total. Incoming Change mostraba el texto de la rama de registro. Both Changes habría conservado ambos bloques.
+
+Opción que usamos y por qué: [Completar con la opción que eligieron en VS Code o indicar si editaron manualmente. Explicar qué texto conservaron y por qué descartaron las demás opciones.]
+
+### Conflicto al fusionar feature/registrar-gasto
+Archivo: 13-git-merge-conflicto-en-terminal.png.
+![Placeholder](https://drive.google.com/file/d/1wH_KvLX4NywVmdSoZCkkRwXwXprZMpuu/view?usp=drive_link)
+
+### Versiones Current e Incoming en VS Code
+Archivo: 14-git-merge-conflicto-readme-en-editor.png.
+![Placeholder](https://drive.google.com/file/d/1lUkr1FoBqWMHYVkjGYU4ekr7MOR5L0Pm/view?usp=drive_link)
+
+### Publicación de main después de resolver el conflicto
+Archivo: 15-git-push-main-tras-resolver-conflicto.png.
+![Placeholder](https://drive.google.com/file/d/1EJwICRJ5JPVxTwHkkdFn3mQnfnbW4n1k/view?usp=drive_link)
+
+## Error simulado y reversión
+
+En fix/validar_valor1 publicamos el error simulado en total.py con el commit f93255d. Ejecutamos git revert f93255d y el historial local mostró el nuevo commit 1a55ab1, seguido del commit original.
+
+### Publicación del error simulado en fix/validar_valor1
+Archivo: 16-git-push-error-simulado-e-inicio-revert.png.
+![Placeholder](https://drive.google.com/file/d/1lqTU7tnmXsLbAovQrSFBuW_PFAkggmDt/view?usp=drive_link)
+
+### Reversión de f93255d en el editor
+Archivo: 17-git-revert-f93255d-editor.png.
+![Placeholder](https://drive.google.com/file/d/19b9LQZNNISjaokaG_JJTT7hKxatmeHk6/view?usp=drive_link)
+
+### Confirmación local del commit de reversión
+Archivo: 18-git-log-revert-confirmado-local.png.
+![Placeholder](https://drive.google.com/file/d/1Jdkr2fetD55IF5rvwKShSaGzXQnpdpBf/view?usp=drive_link)
+
+### Publicación del commit de reversión
+[Agregar aquí la captura del push exitoso o un enlace al commit en GitHub cuando lo hayan verificado.]
+
+## Ejercicio adicional en fix/total
+
+Estas capturas corresponden al commit ae0d7fe y al editor de su reversión en fix/total.
+
+### Commit e historial del error simulado en fix/total
+Archivo: 27-git-commit-y-log-error-simulado-fix-total.jpeg.
+![Placeholder](https://drive.google.com/file/d/1kH3jSp94GhZCmObu6OJsKdeyhQqRG0Sw/view?usp=drive_link)
+
+### Editor de la reversión en fix/total
+Archivo: 28-git-revert-fix-total-editor.jpeg.
+![Placeholder](https://drive.google.com/file/d/1K5hK7D_9C8R-EdZwxpRzKPyqA59j_b0p/view?usp=drive_link)
