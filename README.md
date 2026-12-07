@@ -25,24 +25,30 @@ main.py carga los datos y ejecuta el menú. Para los decimales se escribe un pun
 
 ## Flujo de Git
 
-| Comando | Uso en el proyecto | 
-|:--------|:------:|
-| git config --global user.name | Configurar del perfil de Github de cada autor |
-| git config --global user.email | Configurar del email de cada autor |
-| git init | Crear del repositorio local |
-| git git branch -M main | Nombrar la rama principal "main" |
-| git remote add origin URL | Vincular el repositorio local con el remoto |
-| git push -u origin main | Publicar la primera version en el repositorio remoto |
-| git clone URL | Obtener copia del repositorio en el repositorio local del perfil B |
-| git branch RAMA | Crear una rama |
-| git checkout RAMA / git switch RAMA | Cambiar entre ramas |
-| git status |  |
-| gits add . |  |
-| git commit -m "mensaje" |  |
-| git push |  |
-| git pull |  |
-| git merge RAMA |  |
-| git revert HASH |  |
-| git log --oneline |  |
-| git branch -D RAMA |  |
-| git push origin |  |
+
+| # | Comando | Uso en el proyecto | Capturas |
+|:--------|:--------:|:------:|------:|
+| 1 | git config --global user.name | Configurar del perfil de Github de cada autor | 06, 19 |
+| 2 | git config --global user.email | Configurar del email de cada autor | 06 |
+| 3 | git init | Crear del repositorio local | 01, 19 | 
+| 4 | git git branch -M main | Nombrar la rama principal "main" | 01 |
+| 5 | git remote add origin URL | Vincular el repositorio local con el remoto | 03 |
+| 6 | git push -u origin main | Publicar la primera version en el repositorio remoto | 05 | 
+| 7 | git clone URL | Obtener copia del repositorio en el repositorio local del perfil B | 19 |
+| 8 | git branch RAMA | Crear una rama | 08, 29 |
+| 9 | git checkout RAMA / git switch RAMA | Cambiar entre ramas | 07, 08, 12, 21, 29 |
+| 10 | git status | Revisar cambios  | 09, 19, 29 |
+| 11 | gits add . | Preparar cambios en el Stage Area| 09, 11, 15 |
+| 12 | git commit -m "mensaje" | Guardar cambios con mensaje Conventional Commits | 09, 10, 11, 27 |
+| 13 | git push | Publicar cambios en el repositorio remoto | 05, 11, 15, 16 |
+| 14 | git pull | Recibir cambios del repositorio demoto | 07, 08, 12, 21 |
+| 15 | git merge RAMA | Integrar las ramas | 13, 14, 15 |
+| 16 | git revert HASH | Revertir un commit donde hubo un error | 16, 17 |
+| 17 | git log --oneline | Revisar los commits hechos | 16, 17, 18, 27 |
+| 18 | git branch -D RAMA | Borrar la rama | 29 |
+
+## Evidencias de configuracion y flujos de git
+
+
+
+
