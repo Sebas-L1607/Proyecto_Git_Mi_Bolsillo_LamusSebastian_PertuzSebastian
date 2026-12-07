@@ -7,4 +7,14 @@ env/
 .env.*
 *.tmp
 *.swp
+*.swo
+*~
+.directory
+.Trash-*/
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
 .DS_Store
+._*
+gastos.txt

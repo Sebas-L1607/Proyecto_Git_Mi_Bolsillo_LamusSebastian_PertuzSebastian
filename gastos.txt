@@ -1,3 +1,4 @@
 Cena;Comida;10000.0
 Bus;Transporte;5000.0
 Medicina;Salud;45000.0
+Brunch;Comida;45000.0

@@ -161,3 +161,22 @@ Archivo: 27-git-commit-y-log-error-simulado-fix-total.jpeg.
 ### Editor de la reversión en fix/total
 Archivo: 28-git-revert-fix-total-editor.jpeg.
 ![Placeholder](https://drive.google.com/file/d/1K5hK7D_9C8R-EdZwxpRzKPyqA59j_b0p/view?usp=drive_link)
+
+## Pruebas finales
+
+| # | Prueba | Resultado observado | Evidencia |
+|---:|---|---|---|
+| 1 | Intentar registrar un gasto con `hola`, `-1` y `0`. | El programa rechaza los tres valores y vuelve a pedir el monto. | 31 |
+| 2 | Registrar **Brunch** en la categoría **Comida** por $45.000. | El programa confirma el registro. | 31 |
+| 3 | Seleccionar la opción **2. Listar gastos**. | Aparecen Cena ($10.000), Bus ($5.000), Medicina ($45.000) y Brunch ($45.000). | 31 |
+| 4 | Seleccionar la opción **3. Ver total gastado**. | El programa muestra **4 gastos** y un total de **$105.000**. | 31 |
+| 5 | Salir con la opción **4**, volver a ejecutar `python3 main.py` y listar los gastos. | Los mismos cuatro gastos aparecen al volver a abrir el programa. | 31 |
+| 6 | Ejecutar el listado con la lista vacía. | Aparece el mensaje «No hay gastos registrados». | 22 |
+
+Validación, registro, listado, total y persistencia
+Archivo: 31-pruebas-finales-validacion-listado-total-y-persistencia.png.
+![Placeholder](https://drive.google.com/file/d/1E2nGn-K4_p0t7V3wY9Umi47SGa5mNeXc/view?usp=drive_link)
+
+Listado sin gastos
+Archivo: 22-python-prueba-listado-sin-gastos.jpeg.
+![Placeholder](https://drive.google.com/file/d/1HBEDPOAm_Z4hvVjRjaDasT8D8qANaOJa/view?usp=drive_link)
