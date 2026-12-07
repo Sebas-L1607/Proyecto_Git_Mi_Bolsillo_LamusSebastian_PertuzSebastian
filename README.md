@@ -21,3 +21,28 @@ Desde la carpeta del proyecto y con Python instalado
 | listar.py | Listar gastos en MiBolsillo |
 | total.py | Ver total gastado en MiBolsillo |
 
+main.py carga los datos y ejecuta el menú. Para los decimales se escribe un punto al ingresar el monto. La descripción y la categoría se escriben sin punto y coma porque ese carácter separa los campos de gastos.txt. El archivo se crea en la carpeta desde donde se ejecuta el programa y está excluido de Git.
+
+## Flujo de Git
+
+| Comando | Uso en el proyecto | 
+|:--------|:------:|
+| git config --global user.name | Configurar del perfil de Github de cada autor |
+| git config --global user.email | Configurar del email de cada autor |
+| git init | Crear del repositorio local |
+| git git branch -M main | Nombrar la rama principal "main" |
+| git remote add origin URL | Vincular el repositorio local con el remoto |
+| git push -u origin main | Publicar la primera version en el repositorio remoto |
+| git clone URL | Obtener copia del repositorio en el repositorio local del perfil B |
+| git branch RAMA | Crear una rama |
+| git checkout RAMA / git switch RAMA | Cambiar entre ramas |
+| git status |  |
+| gits add . |  |
+| git commit -m "mensaje" |  |
+| git push |  |
+| git pull |  |
+| git merge RAMA |  |
+| git revert HASH |  |
+| git log --oneline |  |
+| git branch -D RAMA |  |
+| git push origin |  |
