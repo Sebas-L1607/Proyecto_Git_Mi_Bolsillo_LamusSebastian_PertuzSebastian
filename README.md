@@ -49,85 +49,90 @@ main.py carga los datos y ejecuta el menú. Para los decimales se escribe un pun
 
 ## Evidencias de configuracion y flujos de git
 
-### Configuración de Git
+#### Configuración de Git
 Archivo: 06-git-config-list.png.
 ![Placeholder](https://drive.google.com/thumbnail?id=18kafqZLxEX6uT6G8JT6xKzh6hUWReOXv&sz=s1600)
 
-### Inicialización del repositorio y creación de main
+#### Inicialización del repositorio y creación de main
 Archivo: 01-git-init-branch-main.png.
 ![Placeholder](https://drive.google.com/thumbnail?id=1I6Tbdb_hBCENPXLKPXC_xqHmM4X_mSTA&sz=s1600)
 
-### Configuración del remoto origin
+#### Configuración del remoto origin
 Archivo: 03-git-remote-add-origin-verificacion.png.
 ![Placeholder](https://drive.google.com/thumbnail?id=1i7jh-PJLJ0alw_1UhYsv9UMj9m49flFA&sz=s1600)
 
-### Primer push de main
+
+#### Primer push de main
 Archivo: 05-git-push-inicial-main.png.
 ![Placeholder](https://drive.google.com/thumbnail?id=1tlKxiF5R0jmIilJ8znV_UrnJg2pfK3Vd&sz=s1600)
 
-#### Configuración y clonación 
+##### Configuración y clonación 
 Archivo: 19-git-config-y-clone-integrante-b.jpeg.
 ![Placeholder](https://drive.google.com/thumbnail?id=1Wxh7Ja21ATVFHg79uvakxusDzSqDAxeU&sz=s1600)
 
-### Historial inicial del repositorio clonado
+#### Historial inicial del repositorio clonado
 Archivo: 20-git-graph-main-tras-clonacion.jpeg.
 ![Placeholder](https://drive.google.com/thumbnail?id=1g0ctbXAwpOge8kvC_hIhIaWndYXq06dX&sz=s1600)
 
-#### Cambio a main y verificación de sincronización
+##### Cambio a main y verificación de sincronización
 Archivo: 07-git-checkout-main-pull-al-dia.png.
 ![Placeholder](https://drive.google.com/thumbnail?id=1v-VVewRhQ_Pgnt3y1bgT9PJdueiVPmjd&sz=s1600)
 
-#### Creación y cambio a feature/registrar-gasto
+##### Creación y cambio a feature/registrar-gasto
 Archivo: 08-git-branch-switch-registrar-gasto.png.
 ![Placeholder](https://drive.google.com/thumbnail?id=1DepZqNNYgndon1x5n8k0D8DnpFypMt-F&sz=s1600)
 
-### Creación de feature/listar-total y pull 
+#### Creación de feature/listar-total y pull 
 Archivo: 21-git-pull-y-checkout-feature-listar-total.jpeg.
 ![Placeholder](https://drive.google.com/thumbnail?id=1UYngRBMNSccQVN5HSLJYxF2Rx-ZIVriH&sz=s1600)
 
-### Intento de commit con cambios pendientes de preparar
+#### Intento de commit con cambios pendientes de preparar
 Archivo: 02-git-commit-intento-sin-staging.png.
 ![Placeholder](https://drive.google.com/thumbnail?id=1U6oGMrVZh4OWHDhzcgHclV8EmpaTdv5t&sz=s1600)
 
-### Publicación de feature/registrar-gasto
+#### Publicación de feature/registrar-gasto
 Archivo: 11-git-push-feature-registrar-gasto.png.
 ![Placeholder](https://drive.google.com/thumbnail?id=1sMyrg0yMYnjqEIBNxdq0fRZ_bDI3JIpI&sz=s1600)
 
-### Actualización de main mediante pull
+#### Actualización de main mediante pull
 Archivo: 12-git-pull-main-fast-forward.png.
 ![Placeholder](https://drive.google.com/thumbnail?id=16takXxAytALTByYZHy7aNOWG73rBeR8V&sz=s1600)
 
-### Formulario del pull request del listado
+#### Formulario del pull request del listado
 Archivo: 23-github-formulario-pull-request-listar-total.jpeg.
 ![Placeholder](https://drive.google.com/thumbnail?id=14LB_5FGDTKZoI8O7O_-QuO7zJKwrDxHv&sz=s1600)
 
-### Commits y cambios de feature/listar-total
+#### Commits y cambios de feature/listar-total
 Archivo: 24-github-commits-y-diff-feature-listar-total.jpeg.
 ![Placeholder](https://drive.google.com/thumbnail?id=1VVMMId3enOzE27ptnig2H369ypBC8v_E&sz=s1600)
 
-### Pull request del listado abierto
+#### Pull request del listado abierto
 Archivo: 25-github-pull-request-listar-total-abierto.jpeg.
 ![Placeholder](https://drive.google.com/thumbnail?id=1aEympde_gsRBZamqUKA6y-vt4ifttDcv&sz=s1600)
 
-### Creación de la rama de documentación y revisión del README
-Archivo: 29-git-branch-switch-y-status-documentation.png.
+#### Creación de la rama de documentación y revisión del README
+Archivo: 29-git-branch-switch-y-status-documentation.png
 ![Placeholder](https://drive.google.com/thumbnail?id=1uLys282-LjUqPutdWIAOZ4M2lrCmihL9&sz=s1600)
+
+#### Integración y eliminación local de la rama documentation
+Archivo: 30-git-merge-y-eliminacion-rama-documentation.png
+![Placeholder](https://drive.google.com/thumbnail?id=1TK_Kf9PY3h99YOQzsLO-pc_x65GrQS17&sz=s1600)
 
 ## Conflicto de fusión
 
 El listado ya estaba integrado en main cuando intentamos fusionar feature/registrar-gasto. Git marcó un conflicto en el README. Current Change mostraba la descripción de main sobre la consulta de gastos y el total. Incoming Change mostraba el texto de la rama de registro. Both Changes habría conservado ambos bloques.
 
-Opción que usamos y por qué: [Completar con la opción que eligieron en VS Code o indicar si editaron manualmente. Explicar qué texto conservaron y por qué descartaron las demás opciones.]
+Opción que usamos y por qué: Resolvimos el conflicto editando manualmente el bloque del README. Dejamos una sola frase que describe las tres funciones de Mi Bolsillo: registrar, listar y sumar gastos. Conservar solo Current habría dejado por fuera el registro. Aceptar Incoming tal como aparecía habría conservado dos líneas de introducción, y Both habría reunido ambos bloques con información repetida.
 
-### Conflicto al fusionar feature/registrar-gasto
+#### Conflicto al fusionar feature/registrar-gasto
 Archivo: 13-git-merge-conflicto-en-terminal.png.
 ![Placeholder](https://drive.google.com/thumbnail?id=1wH_KvLX4NywVmdSoZCkkRwXwXprZMpuu&sz=s1600)
 
-### Versiones Current e Incoming en VS Code
+#### Versiones Current e Incoming en VS Code
 Archivo: 14-git-merge-conflicto-readme-en-editor.png.
 ![Placeholder](https://drive.google.com/thumbnail?id=1lUkr1FoBqWMHYVkjGYU4ekr7MOR5L0Pm&sz=s1600)
 
-### Publicación de main después de resolver el conflicto
+#### Publicación de main después de resolver el conflicto
 Archivo: 15-git-push-main-tras-resolver-conflicto.png.
 ![Placeholder](https://drive.google.com/thumbnail?id=1EJwICRJ5JPVxTwHkkdFn3mQnfnbW4n1k&sz=s1600)
 
@@ -135,30 +140,31 @@ Archivo: 15-git-push-main-tras-resolver-conflicto.png.
 
 En fix/validar_valor1 publicamos el error simulado en total.py con el commit f93255d. Ejecutamos git revert f93255d y el historial local mostró el nuevo commit 1a55ab1, seguido del commit original.
 
-### Publicación del error simulado en fix/validar_valor1
+#### Publicación del error simulado en fix/validar_valor1
 Archivo: 16-git-push-error-simulado-e-inicio-revert.png.
 ![Placeholder](https://drive.google.com/thumbnail?id=1P007XuMfWO29qAu8oVjF8_H1MYJfLDgM&sz=s1600)
 
-### Reversión de f93255d en el editor
+#### Reversión de f93255d en el editor
 Archivo: 17-git-revert-f93255d-editor.png.
 ![Placeholder](https://drive.google.com/thumbnail?id=19b9LQZNNISjaokaG_JJTT7hKxatmeHk6&sz=s1600)
 
-### Confirmación local del commit de reversión
+#### Confirmación local del commit de reversión
 Archivo: 18-git-log-revert-confirmado-local.png.
 ![Placeholder](https://drive.google.com/thumbnail?id=1Jdkr2fetD55IF5rvwKShSaGzXQnpdpBf&sz=s1600)
 
-### Publicación del commit de reversión
-[Agregar aquí la captura del push exitoso o un enlace al commit en GitHub cuando lo hayan verificado.]
+#### Publicación del commit de reversión
+Archivo: 18-git-log-revert-confirmado-local.png.
+![Placeholder](https://drive.google.com/thumbnail?id=1Jdkr2fetD55IF5rvwKShSaGzXQnpdpBf&sz=s1600)
 
 ## Ejercicio adicional en fix/total
 
 Estas capturas corresponden al commit ae0d7fe y al editor de su reversión en fix/total.
 
-### Commit e historial del error simulado en fix/total
+#### Commit e historial del error simulado en fix/total
 Archivo: 27-git-commit-y-log-error-simulado-fix-total.jpeg.
 ![Placeholder](https://drive.google.com/thumbnail?id=1kH3jSp94GhZCmObu6OJsKdeyhQqRG0Sw&sz=s1600)
 
-### Editor de la reversión en fix/total
+#### Editor de la reversión en fix/total
 Archivo: 28-git-revert-fix-total-editor.jpeg.
 ![Placeholder](https://drive.google.com/thumbnail?id=1K5hK7D_9C8R-EdZwxpRzKPyqA59j_b0p&sz=s1600)
 
@@ -173,10 +179,10 @@ Archivo: 28-git-revert-fix-total-editor.jpeg.
 | 5 | Salir con la opción **4**, volver a ejecutar `python3 main.py` y listar los gastos. | Los mismos cuatro gastos aparecen al volver a abrir el programa. | 31 |
 | 6 | Ejecutar el listado con la lista vacía. | Aparece el mensaje «No hay gastos registrados». | 22 |
 
-Validación, registro, listado, total y persistencia
+#### Validación, registro, listado, total y persistencia
 Archivo: 31-pruebas-finales-validacion-listado-total-y-persistencia.png.
 ![Placeholder](https://drive.google.com/thumbnail?id=1E2nGn-K4_p0t7V3wY9Umi47SGa5mNeXc&sz=s1600)
 
-Listado sin gastos
+#### Listado sin gastos
 Archivo: 22-python-prueba-listado-sin-gastos.jpeg.
 ![Placeholder](https://drive.google.com/thumbnail?id=1HBEDPOAm_Z4hvVjRjaDasT8D8qANaOJa&sz=s1600)
